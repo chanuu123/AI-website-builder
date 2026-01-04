@@ -56,8 +56,7 @@ It is powered by **crewAI** for multi-agent orchestration and **Gradio** for a u
 
 1. Clone the repository:
    ```bash
-   https://github.com/Manikantabaliji/AI-Website-Builder.git
-   cd engineering_team
+   https://github.com/chanuu123/AI-website-builder.git
 
 
 2. Install [uv](https://docs.astral.sh/uv/):
